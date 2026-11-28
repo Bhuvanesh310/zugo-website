@@ -1,0 +1,54 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Brand colors */
+  --color-primary: #a3ff12;
+  --color-primary-hover: #b5ff40;
+
+  /* Background colors */
+  --color-bg: #080808;
+  --color-bg-secondary: #101010;
+  --color-bg-card: #171717;
+  --color-bg-elevated: #202020;
+
+  /* Text colors */
+  --color-text: #f5f5f5;
+  --color-text-secondary: #a1a1a1;
+  --color-text-muted: #666666;
+
+  /* Borders */
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-border-hover: rgba(163, 255, 18, 0.45);
+
+  /* Typography */
+  --font-primary: 'DM Sans', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+
+  /* Layout */
+  --container-width: 1440px;
+  --section-padding: 120px;
+  --navbar-height: 82px;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 15px 50px rgba(0, 0, 0, 0.3);
+  --shadow-glow: 0 0 35px rgba(163, 255, 18, 0.12);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+  --transition-smooth: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index */
+  --z-base: 1;
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+}
