@@ -1,14 +1,104 @@
 
+/* =========================================
+   ZUGO NAVBAR BRAND
+========================================= */
+
 .navbar__brand {
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  width: fit-content;
+  flex: 0 0 auto;
   text-decoration: none;
 }
 
 .navbar__brand img {
   display: block;
-  width: 110px;
-  height: auto;
-  max-height: 55px;
+  width: 62px;
+  height: 62px;
+  max-height: 62px;
+  flex-shrink: 0;
   object-fit: contain;
 }
+
+.navbar__brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+}
+
+.navbar__brand-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  font-family: var(--font-heading);
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.navbar__brand-title,
+.navbar__brand-company {
+  color: #06C6BA !important;
+  font-size: inherit;
+  font-weight: 700;
+}
+
+.navbar__brand-tagline {
+  color: #65635e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .navbar__brand {
+    gap: 9px;
+  }
+
+  .navbar__brand img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .navbar__brand-name {
+    gap: 5px;
+    font-size: 13px;
+  }
+
+  .navbar__brand-tagline {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+/* FIX: Keep ZUGO text close to logo */
+
+.navbar__brand {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  width: fit-content !important;
+  margin: 0 !important;
+}
+
+.navbar__brand img {
+  width: 62px;
+  height: 62px;
+  margin: 0 !important;
+  flex-shrink: 0;
+}
+
+.navbar__brand-text {
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: 0 0 auto;
+  align-items: flex-start;
+}
+

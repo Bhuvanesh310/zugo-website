@@ -40,10 +40,10 @@ const services = [
   },
   {
     number: "04",
-    title: "Web Design & Development",
+    title: "Web Design & APP Development",
     description:
       "Create modern, responsive digital experiences that turn visitors into customers.",
-    tags: ["Website Design", "Development", "UI/UX"],
+    tags: ["Website Design", "APP Development", "UI/UX"],
     icon: Globe,
   },
   {

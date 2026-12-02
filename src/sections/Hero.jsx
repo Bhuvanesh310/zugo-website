@@ -57,7 +57,7 @@ function Hero() {
             </span>
 
             <span>
-              DIGITAL MARKETING & CREATIVE AGENCY
+              DIGITAL MARKETING & IT SOLUTION
             </span>
 
             <span className="hero__status-dot" />
@@ -71,7 +71,7 @@ function Hero() {
             WE MAKE
             <br />
 
-            BRANDS
+            YOUR BRANDS
             <span className="hero__title-accent">
               {" "}STAND OUT<span className="hero__period">.</span>
             </span>

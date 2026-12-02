@@ -58,16 +58,26 @@ section {
 
 /* Brand */
 
+
 .navbar__brand {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  font-family: var(--font-heading);
-  font-size: 29px;
-  font-weight: 700;
-  letter-spacing: -1.8px;
-  color: var(--color-text);
-  transition: opacity var(--transition-fast);
+  text-decoration: none;
+  flex-shrink: 0;
 }
+
+
+.navbar__brand img {
+  display: block;
+  width: 62px;
+  height: 62px;
+  max-height: 62px;
+  flex: 0 0 62px;
+  object-fit: contain;
+  object-position: center;
+}
+
+
 
 .navbar__brand:hover {
   opacity: 0.8;
@@ -816,4 +826,106 @@ section {
     right: -105px;
     bottom: 95px;
   }
+}
+
+
+/* =========================================
+   ZUGO LIGHT THEME OVERRIDES
+   NAVBAR + HERO
+========================================= */
+
+/* Navbar */
+.navbar--scrolled {
+  background: rgba(247, 246, 242, 0.92);
+  box-shadow: 0 8px 30px rgba(37, 37, 37, 0.07);
+  border-bottom-color: var(--color-border);
+}
+
+/* Primary button */
+.zugo-button--primary {
+  color: #252525;
+}
+
+.zugo-button--primary:hover {
+  box-shadow: 0 8px 30px rgba(185, 149, 99, 0.22);
+}
+
+/* Hero background grid */
+.hero__grid {
+  background-image:
+    linear-gradient(
+      rgba(37, 37, 37, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(37, 37, 37, 0.045) 1px,
+      transparent 1px
+    );
+}
+
+/* Hero decorative glow */
+.hero__glow--two {
+  background: #d8c3a5;
+  opacity: 0.18;
+}
+
+/* Hero eyebrow */
+.hero__eyebrow {
+  border-color: rgba(185, 149, 99, 0.30);
+  background: rgba(185, 149, 99, 0.08);
+}
+
+/* Hero status indicator */
+.hero__status-dot {
+  box-shadow: 0 0 12px rgba(185, 149, 99, 0.45);
+}
+
+/* Hero visual rings */
+.hero__visual-ring {
+  border-color: rgba(185, 149, 99, 0.25);
+}
+
+.hero__visual-ring--inner {
+  border-color: rgba(37, 37, 37, 0.12);
+}
+
+/* Hero visual center */
+.hero__visual-core {
+  border-color: rgba(185, 149, 99, 0.55);
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #eeede8 60%,
+    #e5ddcf
+  );
+  box-shadow:
+    0 0 70px rgba(185, 149, 99, 0.12),
+    inset 0 0 45px rgba(185, 149, 99, 0.08);
+}
+
+/* Floating cards */
+.hero__floating-card {
+  background: rgba(255, 255, 255, 0.92);
+  color: #65635e;
+  box-shadow: 0 8px 25px rgba(37, 37, 37, 0.06);
+}
+
+/* Mobile navbar menu */
+@media (max-width: 768px) {
+  .navbar__mobile {
+    background: rgba(247, 246, 242, 0.98);
+    box-shadow: 0 12px 25px rgba(37, 37, 37, 0.06);
+  }
+}
+
+
+/* =========================================
+   INITIAL NAVBAR - LIGHT THEME FIX
+========================================= */
+
+.navbar {
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom-color: rgba(37, 37, 37, 0.08);
+  box-shadow: 0 4px 18px rgba(37, 37, 37, 0.035);
 }

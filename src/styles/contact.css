@@ -1,15 +1,15 @@
 
 /* =========================================
-   CONTACT SECTION
+   CONTACT SECTION - LIGHT THEME
 ========================================= */
 
 .contact {
   position: relative;
   padding: 125px 0 45px;
-  background: #090909;
-  color: #fff;
+  background: var(--color-bg);
+  color: var(--color-text);
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--color-border);
 }
 
 .contact__container {
@@ -34,13 +34,13 @@
 }
 
 .contact__heading h2 span {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 .contact__heading > p {
   max-width: 500px;
   margin-top: 25px;
-  color: #929292;
+  color: var(--color-text-secondary);
   font-size: 15px;
   line-height: 1.9;
 }
@@ -57,7 +57,7 @@
 /* Information */
 
 .contact__eyebrow {
-  color: #a3ff12;
+  color: var(--color-primary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -65,20 +65,20 @@
 
 .contact__information h3 {
   margin-top: 25px;
-  color: #fff;
+  color: var(--color-text);
   font-size: clamp(29px, 4vw, 45px);
   line-height: 1.2;
   letter-spacing: -1.5px;
 }
 
 .contact__information h3 span {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 .contact__information > p {
   max-width: 410px;
   margin-top: 20px;
-  color: #929292;
+  color: var(--color-text-secondary);
   font-size: 14px;
   line-height: 1.9;
 }
@@ -96,8 +96,8 @@
   gap: 17px;
   min-width: 0;
   padding: 17px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  color: #fff;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text);
   text-decoration: none;
 }
 
@@ -108,9 +108,9 @@
   justify-content: center;
   width: 45px;
   height: 45px;
-  border: 1px solid rgba(163, 255, 18, 0.25);
+  border: 1px solid rgba(185, 149, 99, 0.30);
   border-radius: 50%;
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 .contact__detail > span:nth-child(2) {
@@ -122,7 +122,7 @@
 }
 
 .contact__detail small {
-  color: #777;
+  color: var(--color-text-muted);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -130,18 +130,18 @@
 
 .contact__detail strong {
   overflow-wrap: anywhere;
-  color: #eee;
+  color: var(--color-text);
   font-size: 13px;
   font-weight: 500;
 }
 
 .contact__detail > svg {
-  color: #777;
+  color: var(--color-text-muted);
   transition: 0.3s;
 }
 
 .contact__detail:hover > svg {
-  color: #a3ff12;
+  color: var(--color-primary);
   transform: translate(3px, -3px);
 }
 
@@ -150,7 +150,7 @@
   align-items: center;
   gap: 12px;
   margin-top: 40px;
-  color: #aaa;
+  color: var(--color-text-secondary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -160,26 +160,27 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #a3ff12;
-  box-shadow: 0 0 12px rgba(163, 255, 18, 0.6);
+  background: var(--color-primary);
+  box-shadow: 0 0 12px rgba(185, 149, 99, 0.45);
 }
 
 /* Form wrapper */
 
 .contact__form-wrapper {
   padding: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--color-border);
   border-radius: 13px;
-  background: #101010;
+  background: var(--color-bg-card);
+  box-shadow: 0 12px 35px rgba(37, 37, 37, 0.04);
 }
 
 .contact__form-heading {
   padding-bottom: 28px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .contact__form-heading span {
-  color: #a3ff12;
+  color: var(--color-primary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -187,7 +188,7 @@
 
 .contact__form-heading h3 {
   margin-top: 15px;
-  color: #fff;
+  color: var(--color-text);
   font-size: 29px;
   letter-spacing: -1px;
 }
@@ -208,7 +209,7 @@
 }
 
 .contact__field label {
-  color: #aaa;
+  color: var(--color-text-secondary);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.2px;
@@ -220,10 +221,10 @@
   width: 100%;
   padding: 15px 16px;
   outline: none;
-  border: 1px solid #292929;
+  border: 1px solid rgba(37, 37, 37, 0.14);
   border-radius: 6px;
-  color: #fff;
-  background: #171717;
+  color: var(--color-text);
+  background: #f7f6f2;
   font-family: inherit;
   font-size: 13px;
   transition: border-color 0.3s ease;
@@ -232,22 +233,22 @@
 .contact__field input:focus,
 .contact__field select:focus,
 .contact__field textarea:focus {
-  border-color: #a3ff12;
+  border-color: var(--color-primary);
 }
 
 .contact__field input::placeholder,
 .contact__field textarea::placeholder {
-  color: #656565;
+  color: var(--color-text-muted);
 }
 
 .contact__field select {
-  color: #aaa;
+  color: var(--color-text-secondary);
   cursor: pointer;
 }
 
 .contact__field select option {
-  background: #171717;
-  color: #fff;
+  background: #ffffff;
+  color: var(--color-text);
 }
 
 .contact__field textarea {
@@ -265,8 +266,8 @@
   padding: 18px 22px;
   border: none;
   border-radius: 40px;
-  color: #090909;
-  background: #a3ff12;
+  color: #ffffff;
+  background: var(--color-primary);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
@@ -275,12 +276,12 @@
 }
 
 .contact__submit:hover {
-  background: #fff;
+  background: #252525;
   transform: translateY(-3px);
 }
 
 .contact__form-note {
-  color: #777;
+  color: var(--color-text-muted);
   font-size: 10px;
   line-height: 1.6;
 }
@@ -294,22 +295,22 @@
   gap: 20px;
   margin-top: 100px;
   padding: 25px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .contact__bottom span {
   display: flex;
   align-items: center;
   gap: 8px;
-  color: #888;
+  color: var(--color-text-muted);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.3px;
 }
 
 .contact__bottom span:last-child {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 /* =========================================
@@ -397,7 +398,6 @@
   }
 }
 
-
 /* Contact social media links */
 
 .contact-socials {
@@ -407,7 +407,7 @@
 .contact-socials__label {
   display: block;
   margin-bottom: 18px;
-  color: #999;
+  color: var(--color-text-secondary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -424,32 +424,32 @@
   align-items: center;
   gap: 9px;
   padding: 12px 15px;
-  border: 1px solid #292929;
+  border: 1px solid var(--color-border);
   border-radius: 30px;
-  color: #fff;
+  color: var(--color-text);
   font-size: 12px;
   text-decoration: none;
   transition: all 0.3s ease;
 }
 
 .contact-socials__links a svg:first-child {
-  color: #a3ff12;
+  color: var(--color-primary);
   transition: color 0.3s ease;
 }
 
 .contact-socials__links a svg:last-child {
-  color: #777;
+  color: var(--color-text-muted);
 }
 
 .contact-socials__links a:hover {
-  background: #a3ff12;
-  border-color: #a3ff12;
-  color: #000;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #ffffff;
   transform: translateY(-3px);
 }
 
 .contact-socials__links a:hover svg {
-  color: #000;
+  color: #ffffff;
 }
 
 @media (max-width: 600px) {
@@ -462,6 +462,9 @@
     font-size: 11px;
   }
 }
+
+/* Facebook icon */
+
 .facebook-icon {
   display: inline-flex;
   align-items: center;
@@ -469,8 +472,8 @@
   width: 19px;
   height: 19px;
   border-radius: 50%;
-  background: #a3ff12;
-  color: #000;
+  background: var(--color-primary);
+  color: #ffffff;
   font-size: 15px;
   font-weight: 900;
   font-family: Arial, sans-serif;
@@ -485,27 +488,11 @@
 }
 
 .contact__phone-numbers a {
-  color: #fff;
+  color: var(--color-text);
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .contact__phone-numbers a:hover {
-  color: #a3ff12;
-}
-
-/* Facebook icon */
-
-.facebook-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 19px;
-  height: 19px;
-  border-radius: 50%;
-  background: #a3ff12;
-  color: #000;
-  font-size: 15px;
-  font-weight: 900;
-  font-family: Arial, sans-serif;
+  color: var(--color-primary);
 }

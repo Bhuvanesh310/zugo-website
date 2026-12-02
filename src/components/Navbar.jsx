@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -101,7 +102,6 @@ function Navbar () {
           onClick={() => {
             closeMenu()
 
-            // Home clicked while already on Home
             if (link.href === '/' && location.pathname === '/') {
               window.scrollTo({
                 top: 0,
@@ -119,13 +119,29 @@ function Navbar () {
   return (
     <header className={`navbar ${scrolled ? 'navbar--scrolled' : ''}`}>
       <div className='navbar__container container'>
+
+        {/* ZUGO BRANDING */}
         <Link
           to='/'
           className='navbar__brand'
           onClick={closeMenu}
-          aria-label='Zugo home'
+          aria-label='ZUGO Private Limited home'
         >
-          <img src='/logo/Zugo.jpg.jpeg' alt='ZUGO Private Limited' />
+          <img
+            src='/logo/zugo-icon.png'
+            alt='ZUGO symbol'
+          />
+
+          <div className='navbar__brand-text'>
+            <div className='navbar__brand-name'>
+              <span className='navbar__brand-title'>ZUGO</span>
+              <span className='navbar__brand-company'>PRIVATE LIMITED</span>
+            </div>
+
+            <span className='navbar__brand-tagline'>
+              YOUR GROWTH. OUR VISION.
+            </span>
+          </div>
         </Link>
 
         <nav className='navbar__links' aria-label='Main navigation'>

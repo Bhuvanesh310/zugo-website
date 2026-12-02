@@ -1,14 +1,14 @@
 
 /* =========================================
-   SERVICES SECTION
+   SERVICES SECTION - LIGHT THEME
 ========================================= */
 
 .services {
   position: relative;
   padding: 125px 0;
-  background: #090909;
+  background: var(--color-bg);
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid var(--color-border);
 }
 
 .services__container {
@@ -28,7 +28,7 @@
 
 .services__heading-left h2 {
   margin-top: 35px;
-  color: #fff;
+  color: var(--color-text);
   font-family: var(--font-heading);
   font-size: clamp(65px, 9vw, 115px);
   font-weight: 700;
@@ -37,7 +37,7 @@
 }
 
 .services__heading-left h2 span {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 .services__heading-right {
@@ -46,7 +46,7 @@
 }
 
 .services__heading-caption {
-  color: #a3ff12;
+  color: var(--color-primary);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -54,7 +54,7 @@
 
 .services__heading-right p {
   margin-top: 20px;
-  color: #999;
+  color: var(--color-text-secondary);
   font-size: 14px;
   line-height: 1.9;
 }
@@ -64,7 +64,7 @@
   align-items: center;
   gap: 12px;
   margin-top: 25px;
-  color: #fff;
+  color: var(--color-text);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -72,7 +72,7 @@
 }
 
 .services__heading-link:hover {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 /* Grid */
@@ -80,8 +80,8 @@
 .services__grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  border-top: 1px solid rgba(255, 255, 255, 0.13);
-  border-left: 1px solid rgba(255, 255, 255, 0.13);
+  border-top: 1px solid var(--color-border);
+  border-left: 1px solid var(--color-border);
 }
 
 /* Individual card */
@@ -94,16 +94,16 @@
   min-height: 345px;
   padding: 30px;
   overflow: hidden;
-  background: #0d0d0d;
-  border-right: 1px solid rgba(255, 255, 255, 0.13);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.13);
+  background: var(--color-bg-card);
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
   transition:
     background 0.4s ease,
     transform 0.4s ease;
 }
 
 .service-card:hover {
-  background: #151b0d;
+  background: #f1eee7;
 }
 
 .service-card__top {
@@ -115,7 +115,7 @@
 }
 
 .service-card__number {
-  color: #777;
+  color: var(--color-text-muted);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -127,16 +127,16 @@
   justify-content: center;
   width: 52px;
   height: 52px;
-  border: 1px solid rgba(163, 255, 18, 0.25);
+  border: 1px solid rgba(185, 149, 99, 0.30);
   border-radius: 50%;
-  color: #a3ff12;
+  color: var(--color-primary);
   transition: all 0.4s ease;
 }
 
 .service-card:hover .service-card__icon {
-  color: #090909;
-  background: #a3ff12;
-  border-color: #a3ff12;
+  color: #ffffff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
   transform: rotate(-12deg) scale(1.08);
 }
 
@@ -147,7 +147,7 @@
 }
 
 .service-card__content h3 {
-  color: #fff;
+  color: var(--color-text);
   font-family: var(--font-heading);
   font-size: clamp(21px, 2vw, 27px);
   font-weight: 700;
@@ -158,7 +158,7 @@
 .service-card__content p {
   max-width: 340px;
   margin-top: 16px;
-  color: #929292;
+  color: var(--color-text-secondary);
   font-size: 13px;
   line-height: 1.85;
 }
@@ -181,17 +181,17 @@
 
 .service-card__tags span {
   padding: 7px 10px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid var(--color-border);
   border-radius: 30px;
-  color: #999;
+  color: var(--color-text-secondary);
   font-size: 9px;
   white-space: nowrap;
   transition: all 0.3s ease;
 }
 
 .service-card:hover .service-card__tags span {
-  border-color: rgba(163, 255, 18, 0.25);
-  color: #c1ef8a;
+  border-color: rgba(185, 149, 99, 0.35);
+  color: #8b6a40;
 }
 
 .service-card__arrow {
@@ -201,17 +201,17 @@
   justify-content: center;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(37, 37, 37, 0.20);
   border-radius: 50%;
-  color: #fff;
+  color: var(--color-text);
   transition: all 0.35s ease;
 }
 
 .service-card__arrow:hover,
 .service-card:hover .service-card__arrow {
-  color: #090909;
-  background: #a3ff12;
-  border-color: #a3ff12;
+  color: #ffffff;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
   transform: rotate(45deg);
 }
 
@@ -222,7 +222,7 @@
   width: 220px;
   height: 220px;
   border-radius: 50%;
-  background: rgba(163, 255, 18, 0.07);
+  background: rgba(185, 149, 99, 0.12);
   filter: blur(65px);
   opacity: 0;
   transition: opacity 0.5s ease;
@@ -242,19 +242,19 @@
   gap: 30px;
   margin-top: 80px;
   padding: 45px 50px;
-  border: 1px solid rgba(163, 255, 18, 0.2);
+  border: 1px solid rgba(185, 149, 99, 0.30);
   border-radius: 14px;
   background:
     radial-gradient(
       circle at 10% 50%,
-      rgba(163, 255, 18, 0.08),
+      rgba(185, 149, 99, 0.10),
       transparent 55%
     ),
-    #111;
+    #eeede8;
 }
 
 .services__bottom-label {
-  color: #929292;
+  color: var(--color-text-muted);
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.8px;
@@ -262,7 +262,7 @@
 
 .services__bottom h3 {
   margin-top: 14px;
-  color: #fff;
+  color: var(--color-text);
   font-family: var(--font-heading);
   font-size: clamp(25px, 4vw, 42px);
   font-weight: 700;
@@ -270,7 +270,7 @@
 }
 
 .services__bottom h3 span {
-  color: #a3ff12;
+  color: var(--color-primary);
 }
 
 .services__bottom-button {
@@ -281,8 +281,8 @@
   flex-shrink: 0;
   padding: 17px 23px;
   border-radius: 40px;
-  background: #a3ff12;
-  color: #090909;
+  background: var(--color-primary);
+  color: #ffffff;
   font-size: 12px;
   font-weight: 700;
   transition:
@@ -291,7 +291,7 @@
 }
 
 .services__bottom-button:hover {
-  background: #fff;
+  background: #252525;
   transform: translateY(-4px);
 }
 

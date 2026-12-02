@@ -1,120 +1,138 @@
-
-import { useState } from "react";
-import { motion } from "framer-motion";
+import { useState } from 'react'
+import { motion } from 'framer-motion'
 import {
   ArrowUpRight,
   Mail,
   MessageCircle,
   MapPin,
   Send,
-  Phone,
-} from "lucide-react";
+  Phone
+} from 'lucide-react'
 
-import "../styles/contact.css";
+import '../styles/contact.css'
 
 // Custom Facebook icon
-function FacebookIcon() {
+function FacebookIcon () {
   return (
-    <span className="facebook-icon" aria-hidden="true">
+    <span className='facebook-icon' aria-hidden='true'>
       f
     </span>
-  );
+  )
 }
 
 // Custom Instagram icon
-function InstagramIcon() {
+function InstagramIcon () {
   return (
     <svg
-      width="19"
-      height="19"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
+      width='19'
+      height='19'
+      viewBox='0 0 24 24'
+      fill='none'
+      stroke='currentColor'
+      strokeWidth='2'
+      strokeLinecap='round'
+      strokeLinejoin='round'
+      aria-hidden='true'
     >
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" />
+      <rect x='3' y='3' width='18' height='18' rx='5' />
+      <circle cx='12' cy='12' r='4' />
+      <circle cx='17.5' cy='6.5' r='0.8' fill='currentColor' />
     </svg>
-  );
+  )
+}
+
+// Custom YouTube icon
+function YouTubeIcon () {
+  return (
+    <svg
+      width='19'
+      height='19'
+      viewBox='0 0 24 24'
+      fill='currentColor'
+      aria-hidden='true'
+    >
+      <path d='M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8Z' />
+      <path d='m9.6 15.6 6.3-3.6-6.3-3.6v7.2Z' fill='#fff' />
+    </svg>
+  )
 }
 
 // Contact information
-const CONTACT_EMAIL = "zugopvtnetwork@gmail.com";
-const WHATSAPP_NUMBER = "919944656006";
+const CONTACT_EMAIL = 'zugopvtnetwork@gmail.com'
+const WHATSAPP_NUMBER = '919944656006'
 
 const socialLinks = [
   {
-    name: "Instagram",
-    href: "https://www.instagram.com/zugopvt/?hl=en",
-    icon: InstagramIcon,
+    name: 'Instagram',
+    href: 'https://www.instagram.com/zugopvt/?hl=en',
+    icon: InstagramIcon
   },
   {
-    name: "Facebook",
-    href: "https://www.facebook.com/profile.php?id=61595225026831",
-    icon: FacebookIcon,
+    name: 'Facebook',
+    href: 'https://www.facebook.com/profile.php?id=61595225026831',
+    icon: FacebookIcon
   },
   {
-    name: "WhatsApp",
+    name: 'WhatsApp',
     href: `https://wa.me/${WHATSAPP_NUMBER}`,
-    icon: MessageCircle,
+    icon: MessageCircle
   },
-];
+  {
+    name: 'YouTube',
+    href: 'https://youtube.com/@zugoprivatelimited?si=ug36uDKJY8uzpCYN',
+    icon: YouTubeIcon
+  }
+]
 
-function Contact() {
+function Contact () {
   const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    service: "",
-    message: "",
-  });
+    name: '',
+    email: '',
+    service: '',
+    message: ''
+  })
 
-  const handleChange = (event) => {
-    const { name, value } = event.target;
+  const handleChange = event => {
+    const { name, value } = event.target
 
-    setFormData((previous) => ({
+    setFormData(previous => ({
       ...previous,
-      [name]: value,
-    }));
-  };
+      [name]: value
+    }))
+  }
 
   // Email enquiry submission
-  const handleSubmit = (event) => {
-    event.preventDefault();
+  const handleSubmit = event => {
+    event.preventDefault()
 
     const subject = encodeURIComponent(
       `New website enquiry from ${formData.name}`
-    );
+    )
 
     const body = encodeURIComponent(
       `Name: ${formData.name}\n` +
-      `Email: ${formData.email}\n` +
-      `Service: ${formData.service}\n\n` +
-      `Message:\n${formData.message}`
-    );
+        `Email: ${formData.email}\n` +
+        `Service: ${formData.service}\n\n` +
+        `Message:\n${formData.message}`
+    )
 
-    window.location.href =
-      `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
-  };
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`
+  }
 
   return (
-    <section className="contact" id="contact">
-      <div className="contact__container">
-
+    <section className='contact' id='contact'>
+      <div className='contact__container'>
         {/* Heading */}
 
         <motion.div
-          className="contact__heading"
+          className='contact__heading'
           initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
         >
-          <span className="section-label">
-            <span className="section-label__dot" />
+          <span className='section-label'>
+            <span className='section-label__dot' />
             LET'S CONNECT
           </span>
 
@@ -125,28 +143,24 @@ function Contact() {
           </h2>
 
           <p>
-            Great things start with a conversation.
-            Tell us what you're planning, and let's
-            create something meaningful together.
+            Great things start with a conversation. Tell us what you're
+            planning, and let's create something meaningful together.
           </p>
         </motion.div>
 
         {/* Contact content */}
 
-        <div className="contact__layout">
-
+        <div className='contact__layout'>
           {/* Contact information */}
 
           <motion.div
-            className="contact__information"
+            className='contact__information'
             initial={{ opacity: 0, x: -35 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <span className="contact__eyebrow">
-              GET IN TOUCH
-            </span>
+            <span className='contact__eyebrow'>GET IN TOUCH</span>
 
             <h3>
               Let's turn your
@@ -155,22 +169,17 @@ function Contact() {
             </h3>
 
             <p>
-              Whether you need a new brand identity,
-              creative content or a complete digital
-              marketing strategy, we're ready to listen.
+              Whether you need a new brand identity, creative content or a
+              complete digital marketing strategy, we're ready to listen.
             </p>
 
             {/* Contact details */}
 
-            <div className="contact__details">
-
+            <div className='contact__details'>
               {/* Email */}
 
-              <a
-                href={`mailto:${CONTACT_EMAIL}`}
-                className="contact__detail"
-              >
-                <span className="contact__detail-icon">
+              <a href={`mailto:${CONTACT_EMAIL}`} className='contact__detail'>
+                <span className='contact__detail-icon'>
                   <Mail size={21} />
                 </span>
 
@@ -186,11 +195,11 @@ function Contact() {
 
               <a
                 href={`https://wa.me/${WHATSAPP_NUMBER}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="contact__detail"
+                target='_blank'
+                rel='noopener noreferrer'
+                className='contact__detail'
               >
-                <span className="contact__detail-icon">
+                <span className='contact__detail-icon'>
                   <MessageCircle size={21} />
                 </span>
 
@@ -204,63 +213,54 @@ function Contact() {
 
               {/* Phone numbers */}
 
-              <div className="contact__detail">
-                <span className="contact__detail-icon">
+              <div className='contact__detail'>
+                <span className='contact__detail-icon'>
                   <Phone size={21} />
                 </span>
 
                 <span>
                   <small>PHONE</small>
 
-                  <strong className="contact__phone-numbers">
-                    <a href="tel:+919944656006">
-                      9944656006
-                    </a>
+                  <strong className='contact__phone-numbers'>
+                    <a href='tel:+919944656006'>9944656006</a>
 
-                    <a href="tel:+919944616006">
-                      9944616006
-                    </a>
+                    <a href='tel:+919944616006'>9944616006</a>
                   </strong>
                 </span>
               </div>
 
               {/* Location */}
 
-              <div className="contact__detail">
-                <span className="contact__detail-icon">
+              <div className='contact__detail'>
+                <span className='contact__detail-icon'>
                   <MapPin size={21} />
                 </span>
 
                 <span>
                   <small>LOCATION</small>
 
-                  <strong>
-                    11(5) P.N ROAD 4 TH STREET
-                    TIRUPUR 641-602
-                  </strong>
+                  <strong>11(5) P.N ROAD 4 TH STREET TIRUPUR 641-602</strong>
                 </span>
               </div>
-
             </div>
 
             {/* Social media links */}
 
-            <div className="contact-socials">
-
-              <span className="contact-socials__label">
+            <div className='contact-socials'>
+              <span className='contact-socials__label'>
                 FOLLOW OUR CREATIVE JOURNEY
               </span>
 
-              <div className="contact-socials__links">
-                {socialLinks.map((social) => {
-                  const Icon = social.icon;
+              <div className='contact-socials__links'>
+                {socialLinks.map(social => {
+                  const Icon = social.icon
 
                   return (
                     <a
                       key={social.name}
                       href={social.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      target='_blank'
+                      rel='noopener noreferrer'
                       aria-label={social.name}
                     >
                       <Icon size={19} />
@@ -269,148 +269,122 @@ function Contact() {
 
                       <ArrowUpRight size={14} />
                     </a>
-                  );
+                  )
                 })}
               </div>
-
             </div>
 
-            <div className="contact__note">
-              <span className="contact__note-dot" />
+            <div className='contact__note'>
+              <span className='contact__note-dot' />
               READY TO CREATE SOMETHING GREAT?
             </div>
-
           </motion.div>
 
           {/* Enquiry form */}
 
           <motion.div
-            className="contact__form-wrapper"
+            className='contact__form-wrapper'
             initial={{ opacity: 0, x: 35 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
           >
-            <div className="contact__form-heading">
+            <div className='contact__form-heading'>
               <span>01 / START A PROJECT</span>
               <h3>Tell us about it.</h3>
             </div>
 
-            <form
-              className="contact__form"
-              onSubmit={handleSubmit}
-            >
-
-              <div className="contact__field">
-                <label htmlFor="contact-name">
-                  YOUR NAME *
-                </label>
+            <form className='contact__form' onSubmit={handleSubmit}>
+              <div className='contact__field'>
+                <label htmlFor='contact-name'>YOUR NAME *</label>
 
                 <input
-                  id="contact-name"
-                  type="text"
-                  name="name"
-                  placeholder="Enter your name"
+                  id='contact-name'
+                  type='text'
+                  name='name'
+                  placeholder='Enter your name'
                   value={formData.name}
                   onChange={handleChange}
                   required
                 />
               </div>
 
-              <div className="contact__field">
-                <label htmlFor="contact-email">
-                  EMAIL ADDRESS *
-                </label>
+              <div className='contact__field'>
+                <label htmlFor='contact-email'>EMAIL ADDRESS *</label>
 
                 <input
-                  id="contact-email"
-                  type="email"
-                  name="email"
-                  placeholder="Enter your email"
+                  id='contact-email'
+                  type='email'
+                  name='email'
+                  placeholder='Enter your email'
                   value={formData.email}
                   onChange={handleChange}
                   required
                 />
               </div>
 
-              <div className="contact__field">
-                <label htmlFor="contact-service">
-                  WHAT DO YOU NEED?
-                </label>
+              <div className='contact__field'>
+                <label htmlFor='contact-service'>WHAT DO YOU NEED?</label>
 
                 <select
-                  id="contact-service"
-                  name="service"
+                  id='contact-service'
+                  name='service'
                   value={formData.service}
                   onChange={handleChange}
                 >
-                  <option value="">Select a service</option>
+                  <option value=''>Select a service</option>
 
-                  <option value="Brand Identity">
-                    Brand Identity
-                  </option>
+                  <option value='Brand Identity'>Brand Identity</option>
 
-                  <option value="Social Media Marketing">
+                  <option value='Social Media Marketing'>
                     Social Media Marketing
                   </option>
 
-                  <option value="Video Production">
-                    Video Production
+                  <option value='Video Production'>Video Production</option>
+
+                  <option value='Web Design & APP Development'>
+                    Web Design & APP Development
                   </option>
 
-                  <option value="Web Design & Development">
-                    Web Design & Development
-                  </option>
+                  <option value='Digital Marketing'>Digital Marketing</option>
 
-                  <option value="Digital Marketing">
-                    Digital Marketing
-                  </option>
-
-                  <option value="Creative Photography">
+                  <option value='Creative Photography'>
                     Creative Photography
                   </option>
 
-                  <option value="Other">Other</option>
+                  <option value='Other'>Other</option>
                 </select>
               </div>
 
-              <div className="contact__field">
-                <label htmlFor="contact-message">
-                  YOUR MESSAGE *
-                </label>
+              <div className='contact__field'>
+                <label htmlFor='contact-message'>YOUR MESSAGE *</label>
 
                 <textarea
-                  id="contact-message"
-                  name="message"
-                  rows="4"
-                  placeholder="Tell us about your project..."
+                  id='contact-message'
+                  name='message'
+                  rows='4'
+                  placeholder='Tell us about your project...'
                   value={formData.message}
                   onChange={handleChange}
                   required
                 />
               </div>
 
-              <button
-                type="submit"
-                className="contact__submit"
-              >
+              <button type='submit' className='contact__submit'>
                 SEND MESSAGE
                 <Send size={18} />
               </button>
 
-              <span className="contact__form-note">
-                Your enquiry will open in your default
-                email application.
+              <span className='contact__form-note'>
+                Your enquiry will open in your default email application.
               </span>
-
             </form>
           </motion.div>
-
         </div>
 
         {/* Bottom message */}
 
-        <div className="contact__bottom">
+        <div className='contact__bottom'>
           <span>YOUR NEXT BIG IDEA STARTS HERE.</span>
 
           <span>
@@ -418,10 +392,9 @@ function Contact() {
             <ArrowUpRight size={16} />
           </span>
         </div>
-
       </div>
     </section>
-  );
+  )
 }
 
-export default Contact;
+export default Contact
