@@ -11,6 +11,7 @@ const navLinks = [
   { name: 'About', href: '/#about', section: 'about' },
   { name: 'Services', href: '/#services', section: 'services' },
   { name: 'Our Work', href: '/work', section: null },
+  { name: 'Poster Works', href: '/posters', section: null },
   { name: 'Contact', href: '/#contact', section: 'contact' }
 ]
 
